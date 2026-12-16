@@ -1,0 +1,76 @@
+{
+  "stack": {
+    "runtime": {
+      "name": "React Native",
+      "version": "0.88"
+    },
+    "framework": {
+      "name": "Expo",
+      "version": "SDK 58"
+    },
+    "language": {
+      "name": "TypeScript",
+      "version": "6.0"
+    },
+    "package_manager": {
+      "name": "Bun",
+      "version": "1.4"
+    },
+    "lockfile": "bun.lock"
+  },
+  "commands": {
+    "dev": [
+      "bun",
+      "run",
+      "start"
+    ],
+    "test": [
+      "bun",
+      "test"
+    ]
+  },
+  "required": [
+    "types"
+  ],
+  "checks": [
+    {
+      "id": "format",
+      "argv": [
+        "bun",
+        "run",
+        "format:check"
+      ]
+    },
+    {
+      "id": "lint",
+      "argv": [
+        "bun",
+        "run",
+        "lint"
+      ]
+    },
+    {
+      "id": "types",
+      "argv": [
+        "bun",
+        "run",
+        "typecheck"
+      ]
+    },
+    {
+      "id": "unused",
+      "argv": [
+        "bun",
+        "run",
+        "check:unused"
+      ]
+    },
+    {
+      "id": "test",
+      "argv": [
+        "bun",
+        "test"
+      ]
+    }
+  ]
+}

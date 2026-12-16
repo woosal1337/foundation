@@ -1,0 +1,81 @@
+{
+  "stack": {
+    "runtime": {
+      "name": "Node.js",
+      "version": "24 LTS"
+    },
+    "framework": {
+      "name": "Next.js",
+      "version": "16.4"
+    },
+    "language": {
+      "name": "TypeScript",
+      "version": "6.0"
+    },
+    "package_manager": {
+      "name": "Bun",
+      "version": "1.4"
+    },
+    "lockfile": "bun.lock"
+  },
+  "commands": {
+    "dev": [
+      "bun",
+      "run",
+      "dev"
+    ],
+    "build": [
+      "bun",
+      "run",
+      "build"
+    ],
+    "test": [
+      "bun",
+      "test"
+    ]
+  },
+  "required": [
+    "types"
+  ],
+  "checks": [
+    {
+      "id": "format",
+      "argv": [
+        "bun",
+        "run",
+        "format:check"
+      ]
+    },
+    {
+      "id": "lint",
+      "argv": [
+        "bun",
+        "run",
+        "lint"
+      ]
+    },
+    {
+      "id": "types",
+      "argv": [
+        "bun",
+        "run",
+        "typecheck"
+      ]
+    },
+    {
+      "id": "unused",
+      "argv": [
+        "bun",
+        "run",
+        "check:unused"
+      ]
+    },
+    {
+      "id": "test",
+      "argv": [
+        "bun",
+        "test"
+      ]
+    }
+  ]
+}

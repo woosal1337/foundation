@@ -1,0 +1,88 @@
+{
+  "stack": {
+    "runtime": {
+      "name": "Python",
+      "version": "3.14"
+    },
+    "framework": {
+      "name": "FastAPI",
+      "version": "0.163"
+    },
+    "package_manager": {
+      "name": "uv",
+      "version": "0.13"
+    },
+    "database": {
+      "name": "MongoDB",
+      "driver": "PyMongo 4"
+    },
+    "lockfile": "uv.lock"
+  },
+  "commands": {
+    "dev": [
+      "uv",
+      "run",
+      "--env-file",
+      ".env.development",
+      "uvicorn",
+      "{package}.main:app",
+      "--reload"
+    ],
+    "test": [
+      "uv",
+      "run",
+      "pytest"
+    ]
+  },
+  "required": [
+    "types"
+  ],
+  "checks": [
+    {
+      "id": "format",
+      "argv": [
+        "uv",
+        "run",
+        "ruff",
+        "format",
+        "--check",
+        "."
+      ]
+    },
+    {
+      "id": "lint",
+      "argv": [
+        "uv",
+        "run",
+        "ruff",
+        "check",
+        "."
+      ]
+    },
+    {
+      "id": "types",
+      "argv": [
+        "uv",
+        "run",
+        "ty",
+        "check"
+      ]
+    },
+    {
+      "id": "unused",
+      "argv": [
+        "uv",
+        "run",
+        "vulture"
+      ]
+    },
+    {
+      "id": "test",
+      "argv": [
+        "uv",
+        "run",
+        "pytest"
+      ]
+    }
+  ]
+}
